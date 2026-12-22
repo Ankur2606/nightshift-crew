@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T20:26:47.055Z",
-  "lastTickAt": "2026-12-22T21:45:50.037Z",
-  "tickCount": 14,
-  "stage": "flaky",
+  "lastTickAt": "2026-12-22T21:51:52.918Z",
+  "tickCount": 15,
+  "stage": "audit",
   "completed": {
     "dep:zod": true
   },
@@ -21,10 +21,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "maintain",
-    "to": "flaky",
-    "note": "no safe dependency bumps left",
-    "at": "2026-12-22T21:45:50.037Z"
+    "from": "flaky",
+    "to": "audit",
+    "note": "no flaky test seen in this window",
+    "at": "2026-12-22T21:51:52.918Z"
   },
   "history": [
     {
