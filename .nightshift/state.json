@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T20:26:47.055Z",
-  "lastTickAt": "2026-12-22T22:53:44.101Z",
-  "tickCount": 25,
-  "stage": "maintain",
+  "lastTickAt": "2026-12-22T22:59:45.469Z",
+  "tickCount": 26,
+  "stage": "flaky",
   "completed": {
     "dep:zod": true
   },
@@ -23,10 +23,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "triage",
-    "to": "maintain",
-    "note": "I have labeled issues 22 and 21 and provided comments for each.",
-    "at": "2026-12-22T22:53:44.101Z"
+    "from": "maintain",
+    "to": "flaky",
+    "note": "no safe dependency bumps left",
+    "at": "2026-12-22T22:59:45.469Z"
   },
   "history": [
     {
