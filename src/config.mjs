@@ -24,6 +24,12 @@ function loadEnvFile(path) {
 const fileEnv = loadEnvFile(join(ROOT, ".env"));
 const env = { ...fileEnv, ...process.env };
 
+// The model provider reads its key from the process environment, so anything the .env
+// file supplies is copied across before the crew starts.
+for (const [key, value] of Object.entries(fileEnv)) {
+  if (!process.env[key]) process.env[key] = value;
+}
+
 export const config = {
   root: ROOT,
   model: env.OMEGA_MODEL ?? "google:gemini-3.1-flash-lite",
