@@ -12,7 +12,7 @@
     "once": "node src/crew.mjs --once",
     "status": "node src/crew.mjs --status",
     "report": "node src/report.mjs",
-    "test": "node --test \"apps/notes-api/test/**/*.test.mjs\""
+    "test": "node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-reporter=spec --test-reporter-destination=stdout \"apps/notes-api/test/**/*.test.mjs\""
   },
   "dependencies": {
     "@future-agi/omega-core": "^1.9.0",

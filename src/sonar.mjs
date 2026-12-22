@@ -30,7 +30,7 @@ export function scan() {
         "-Dsonar.tests=apps/notes-api/test",
         "-Dsonar.test.inclusions=apps/notes-api/test/**/*.test.mjs",
         "-Dsonar.exclusions=node_modules/**,**/node_modules/**,runs/**,.nightshift/**",
-        "-Dsonar.javascript.lcov.reportPaths=",
+        "-Dsonar.javascript.lcov.reportPaths=coverage/lcov.info",
         "-Dsonar.host.url=https://sonarcloud.io"
       ],
       {
