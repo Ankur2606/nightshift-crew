@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T17:21:34.987Z",
-  "lastTickAt": "2026-12-22T17:21:38.217Z",
-  "tickCount": 1,
-  "stage": "maintain",
+  "lastTickAt": "2026-12-22T17:21:47.332Z",
+  "tickCount": 2,
+  "stage": "triage",
   "completed": {},
   "issuesTriaged": [],
   "depsBumped": [],
@@ -14,10 +14,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "triage",
-    "to": "maintain",
-    "note": "stage failed: No API key for google. Set GEMINI_API_KEY or GOOGLE_API_KEY and run again. See https://docs.futureagi.com/docs/omega/help/troubleshooting/models-and-keys#no-api-key.",
-    "at": "2026-12-22T17:21:38.217Z"
+    "from": "maintain",
+    "to": "flaky",
+    "note": "no safe dependency bumps left",
+    "at": "2026-12-22T17:21:47.332Z"
   },
   "history": []
 }

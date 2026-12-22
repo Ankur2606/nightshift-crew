@@ -7,3 +7,15 @@
 2026-12-22T17:21:47.050Z  crew        tick 2 starting the maintain stage {"startedAt":"2026-12-22T17:21:47.050Z"}
 2026-12-22T17:21:47.332Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
 2026-12-22T17:21:47.333Z  crew        handing off to flaky {"from":"maintain"}
+2026-12-22T17:21:50.181Z  crew        committed 0f8ea13
+2026-12-22T17:22:04.159Z  crew        process restarted, resuming from the saved state {"stage":"triage"}
+2026-12-22T17:22:04.161Z  crew        tick 3 starting the triage stage {"startedAt":"2026-12-22T17:22:04.161Z"}
+2026-12-22T17:22:07.020Z  triage      stage failed: Model provider google:gemini-3.1-flash-lite failed: 400 [{
+  "error": {
+    "code": 400,
+    "message": "unrecognized type 'string[]' at properties.labels",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+] {"ok":false,"model":false}
+2026-12-22T17:22:07.038Z  crew        handing off to maintain {"from":"triage"}
