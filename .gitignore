@@ -1,4 +1,6 @@
 node_modules/
+node_modules
+apps/notes-api/node_modules
 .env
 .nightshift/tmp/
 coverage/

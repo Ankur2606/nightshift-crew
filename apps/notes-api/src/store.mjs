@@ -1,4 +1,3 @@
-import { nanoid } from "nanoid";
 
 /**
  * In-memory notes store with an append only event list.
@@ -7,13 +6,14 @@ import { nanoid } from "nanoid";
 export function createStore() {
   const notes = new Map();
   const events = [];
+  let counter = 0;
 
   function record(type, payload) {
     events.push({ type, payload, at: Date.now() });
   }
 
   function create({ title, body, tags = [] }) {
-    const id = nanoid(10);
+    const id = (counter++).toString();
     const note = { id, title, body, tags, createdAt: Date.now(), updatedAt: Date.now() };
     notes.set(id, note);
     record("note.created", { id });

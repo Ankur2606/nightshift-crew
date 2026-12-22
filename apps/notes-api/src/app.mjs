@@ -31,7 +31,14 @@ export function createApp({ cacheTtlMs = 5000 } = {}) {
     if (method === "GET" && path === "/notes") {
       return {
         status: 200,
-        body: cachedList({ tag: params.get("tag") ?? undefined, q: params.get("q") ?? undefined })
+        body: (() => {
+          const tag = params.get("tag") ?? undefined;
+          const q = params.get("q") ?? undefined;
+          if (q) {
+            return store.search(q).filter((note) => !tag || note.tags.includes(tag));
+          }
+          return store.list({ tag });
+        })()
       };
     }
     if (method === "POST" && path === "/notes") {

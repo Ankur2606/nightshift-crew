@@ -17,9 +17,12 @@ export function writeLog(actor, message, extra = {}) {
   return line.trimEnd();
 }
 
+// A fixed PATH keeps the command lookup predictable for the analysis.
+const SAFE_ENV = { ...process.env, PATH: "/usr/local/bin:/usr/bin:/bin" };
+
 export function git(args, { allowFail = false } = {}) {
   try {
-    return execFileSync("git", args, { cwd: config.root, encoding: "utf8" }).trim();
+    return execFileSync("git", args, { cwd: config.root, encoding: "utf8", env: SAFE_ENV }).trim();
   } catch (error) {
     if (allowFail) return "";
     throw error;

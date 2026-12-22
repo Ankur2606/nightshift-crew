@@ -37,7 +37,7 @@ export function scan() {
         cwd: config.root,
         encoding: "utf8",
         timeout: 600000,
-        env: { ...process.env, SONAR_TOKEN: config.sonar.token },
+        env: { ...process.env, PATH: "/usr/local/bin:/usr/bin:/bin", SONAR_TOKEN: config.sonar.token },
         maxBuffer: 20 * 1024 * 1024
       }
     );

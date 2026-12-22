@@ -44,6 +44,24 @@ test("the list endpoint honours tag and query parameters", () => {
   assert.equal(byQuery.body.length, 1);
 });
 
+test("the list endpoint combines tag and query parameters", () => {
+  const app = createApp();
+  app.handle("POST", "/notes", { title: "Buy milk", body: "", tags: ["home"] });
+  app.handle("POST", "/notes", { title: "Pay bills", body: "", tags: ["home", "work"] });
+  const filtered = app.handle("GET", "/notes?q=pay&tag=work", undefined);
+  assert.equal(filtered.body.length, 1);
+  assert.equal(filtered.body[0].title, "Pay bills");
+});
+
+test("the list endpoint honours tag and query together", () => {
+  const app = createApp();
+  app.handle("POST", "/notes", { title: "Milk", body: "", tags: ["home"] });
+  app.handle("POST", "/notes", { title: "Taxes", body: "", tags: ["work"] });
+  const result = app.handle("GET", "/notes?q=Milk&tag=home", undefined);
+  assert.equal(result.body.length, 1);
+  assert.equal(result.body[0].title, "Milk");
+});
+
 test("health reports the number of notes", () => {
   const app = createApp();
   app.handle("POST", "/notes", { title: "One", body: "" });
