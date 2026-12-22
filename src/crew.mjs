@@ -14,7 +14,7 @@ import { agents } from "./agents.mjs";
 import { commitAndPush, writeLog } from "./log.mjs";
 import { hasDone, loadState, markDone, saveState } from "./state.mjs";
 import { ensureLabels, listOpenIssues } from "./github.mjs";
-import { outdated } from "./deps.mjs";
+import { outdated, runTestsWithCoverage } from "./deps.mjs";
 import { huntFlaky } from "./flaky.mjs";
 import { gateStatus, scan } from "./sonar.mjs";
 import { writeMorningReport } from "./report.mjs";
@@ -93,6 +93,8 @@ async function auditStage(state) {
   if (!config.sonar.token) {
     return { ok: true, note: "no SONAR_TOKEN yet, analysis skipped", model: false };
   }
+  const coverage = runTestsWithCoverage();
+  writeLog("auditor", `tests with coverage ${coverage.ok ? "passed" : "failed"}`);
   const analysis = scan();
   writeLog("auditor", `sonar analysis ${analysis.ok ? "finished" : "failed"}`);
   if (!analysis.ok) return { ok: false, note: analysis.output.slice(-300), model: false };
