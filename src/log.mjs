@@ -18,7 +18,7 @@ export function writeLog(actor, message, extra = {}) {
 }
 
 // A fixed PATH keeps the command lookup predictable for the analysis.
-const SAFE_ENV = { ...process.env, PATH: "/usr/local/bin:/usr/bin:/bin" };
+const SAFE_ENV = { ...process.env, PATH: "/usr/bin:/bin" };
 
 export function git(args, { allowFail = false } = {}) {
   try {
