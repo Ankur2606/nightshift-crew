@@ -132,3 +132,8 @@
 
  {"ok":false,"model":false}
 2026-12-22T22:22:15.940Z  crew        handing off to triage {"from":"audit"}
+2026-12-22T22:22:16.978Z  crew        committed 149b6d1
+2026-12-22T22:22:16.979Z  crew        sleeping 360s until the next tick
+2026-12-22T22:28:17.078Z  crew        tick 21 starting the triage stage {"startedAt":"2026-12-22T22:28:17.078Z"}
+2026-12-22T22:28:19.394Z  triage      no untriaged issues left {"ok":true,"model":false}
+2026-12-22T22:28:19.394Z  crew        handing off to maintain {"from":"triage"}
