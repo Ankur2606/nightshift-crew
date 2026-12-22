@@ -1,14 +1,11 @@
 {
   "version": 1,
-  "startedAt": "2026-12-22T19:24:01.107Z",
-  "lastTickAt": "2026-12-22T19:26:11.068Z",
-  "tickCount": 1,
-  "stage": "maintain",
+  "startedAt": null,
+  "lastTickAt": null,
+  "tickCount": 0,
+  "stage": "triage",
   "completed": {},
-  "issuesTriaged": [
-    8,
-    7
-  ],
+  "issuesTriaged": [],
   "depsBumped": [],
   "flakyFixed": false,
   "sonar": {
@@ -16,11 +13,6 @@
     "lastStatus": null,
     "issuesFixed": []
   },
-  "handoff": {
-    "from": "triage",
-    "to": "maintain",
-    "note": "I have labeled and commented on issues 7 and 8.",
-    "at": "2026-12-22T19:26:11.068Z"
-  },
+  "handoff": null,
   "history": []
 }
