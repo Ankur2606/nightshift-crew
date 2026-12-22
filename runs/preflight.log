@@ -1,0 +1,27 @@
+2026-12-22T17:21:35.110Z  crew        shift started for 6 hours {"model":"google:gemini-3.1-flash-lite"}
+2026-12-22T17:21:35.112Z  crew        tick 1 starting the triage stage {"startedAt":"2026-12-22T17:21:35.112Z"}
+2026-12-22T17:21:38.217Z  triage      stage failed: No API key for google. Set GEMINI_API_KEY or GOOGLE_API_KEY and run again. See https://docs.futureagi.com/docs/omega/help/troubleshooting/models-and-keys#no-api-key. {"ok":false,"model":false}
+2026-12-22T17:21:38.217Z  crew        handing off to maintain {"from":"triage"}
+2026-12-22T17:21:40.888Z  crew        committed c2c0642
+2026-12-22T17:21:47.049Z  crew        process restarted, resuming from the saved state {"stage":"maintain"}
+2026-12-22T17:21:47.050Z  crew        tick 2 starting the maintain stage {"startedAt":"2026-12-22T17:21:47.050Z"}
+2026-12-22T17:21:47.332Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
+2026-12-22T17:21:47.333Z  crew        handing off to flaky {"from":"maintain"}
+2026-12-22T17:21:50.181Z  crew        committed 0f8ea13
+2026-12-22T17:22:04.159Z  crew        process restarted, resuming from the saved state {"stage":"triage"}
+2026-12-22T17:22:04.161Z  crew        tick 3 starting the triage stage {"startedAt":"2026-12-22T17:22:04.161Z"}
+2026-12-22T17:22:07.020Z  triage      stage failed: Model provider google:gemini-3.1-flash-lite failed: 400 [{
+  "error": {
+    "code": 400,
+    "message": "unrecognized type 'string[]' at properties.labels",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+] {"ok":false,"model":false}
+2026-12-22T17:22:07.038Z  crew        handing off to maintain {"from":"triage"}
+2026-12-22T17:22:10.667Z  crew        committed f6dada0
+2026-12-22T17:22:16.731Z  crew        process restarted, resuming from the saved state {"stage":"triage"}
+2026-12-22T17:22:16.787Z  crew        tick 4 starting the triage stage {"startedAt":"2026-12-22T17:22:16.787Z"}
+2026-12-22T17:22:27.301Z  triage      I have labeled issues 11 and 12 and left a comment on each. {"ok":true,"model":true}
+2026-12-22T17:22:27.307Z  crew        handing off to maintain {"from":"triage"}
+2026-12-22T17:22:30.712Z  crew        committed eeb9dca
