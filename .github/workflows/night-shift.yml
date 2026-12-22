@@ -36,12 +36,12 @@ jobs:
 
       - name: install dependencies
         run: |
-          npm install --no-audit --no-fund
-          (cd apps/notes-api && npm install --no-audit --no-fund)
+          npm install --ignore-scripts --no-audit --no-fund
+          (cd apps/notes-api && npm ci --ignore-scripts --no-audit --no-fund)
 
       - name: install tirion
         run: |
-          curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh -o /tmp/tirion-install.sh
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh -o /tmp/tirion-install.sh
           sh /tmp/tirion-install.sh --no-app
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
