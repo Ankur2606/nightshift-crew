@@ -24,7 +24,7 @@ const listIssuesTool = tool({
 const labelIssueTool = tool({
   name: "label_issue",
   description: `Apply labels to an issue. Allowed labels: ${LABEL_NAMES.join(", ")}.`,
-  inputSchema: { number: "number", labels: "string[]" },
+  inputSchema: { number: "number", labels: { type: "array", items: { type: "string" } } },
   execute: async ({ number, labels }) => {
     const clean = labels.filter((label) => LABEL_NAMES.includes(label));
     if (clean.length === 0) return { applied: [], rejected: labels, reason: "no allowed label given" };

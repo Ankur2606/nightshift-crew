@@ -1,8 +1,8 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T17:21:34.987Z",
-  "lastTickAt": "2026-12-22T17:21:47.332Z",
-  "tickCount": 2,
+  "lastTickAt": "2026-12-22T17:22:07.020Z",
+  "tickCount": 3,
   "stage": "triage",
   "completed": {},
   "issuesTriaged": [],
@@ -14,10 +14,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "maintain",
-    "to": "flaky",
-    "note": "no safe dependency bumps left",
-    "at": "2026-12-22T17:21:47.332Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "stage failed: Model provider google:gemini-3.1-flash-lite failed: 400 [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"unrecognized type 'string[]' at properties.labels\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]",
+    "at": "2026-12-22T17:22:07.020Z"
   },
   "history": []
 }

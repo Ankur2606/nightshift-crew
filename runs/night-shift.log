@@ -19,3 +19,8 @@
 }
 ] {"ok":false,"model":false}
 2026-12-22T17:22:07.038Z  crew        handing off to maintain {"from":"triage"}
+2026-12-22T17:22:10.667Z  crew        committed f6dada0
+2026-12-22T17:22:16.731Z  crew        process restarted, resuming from the saved state {"stage":"triage"}
+2026-12-22T17:22:16.787Z  crew        tick 4 starting the triage stage {"startedAt":"2026-12-22T17:22:16.787Z"}
+2026-12-22T17:22:27.301Z  triage      I have labeled issues 11 and 12 and left a comment on each. {"ok":true,"model":true}
+2026-12-22T17:22:27.307Z  crew        handing off to maintain {"from":"triage"}
