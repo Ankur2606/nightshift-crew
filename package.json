@@ -1,0 +1,22 @@
+{
+  "name": "nightshift-crew",
+  "version": "1.0.0",
+  "description": "An Omega agent crew that runs the overnight maintenance shift on a repo: triages issues, updates dependencies, hunts flaky tests, checks the SonarQube gate, and leaves a timestamped log plus a morning report.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "shift": "node src/crew.mjs",
+    "once": "node src/crew.mjs --once",
+    "status": "node src/crew.mjs --status",
+    "report": "node src/report.mjs",
+    "test": "node --test \"apps/notes-api/test/**/*.test.mjs\""
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  }
+}
