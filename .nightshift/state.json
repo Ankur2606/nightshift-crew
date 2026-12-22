@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T20:26:47.055Z",
-  "lastTickAt": "2026-12-22T21:03:22.364Z",
-  "tickCount": 7,
-  "stage": "audit",
+  "lastTickAt": "2026-12-22T21:09:30.386Z",
+  "tickCount": 8,
+  "stage": "triage",
   "completed": {
     "dep:zod": true
   },
@@ -21,10 +21,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "flaky",
-    "to": "audit",
-    "note": "no flaky test seen in this window",
-    "at": "2026-12-22T21:03:22.364Z"
+    "from": "audit",
+    "to": "triage",
+    "note": "gine: Load active rules\n[INFO]  ScannerEngine: Load active rules (done) | time=615ms\n[ERROR] ScannerEngine: You are running CI analysis while Automatic Analysis is enabled. Please consider disabling one or the other.\n[ERROR] Bootstrapper: An error occurred: Error: Scanner engine failed with code 1\n\n",
+    "at": "2026-12-22T21:09:30.386Z"
   },
   "history": [
     {
