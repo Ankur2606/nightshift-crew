@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "startedAt": "2026-12-22T17:21:34.987Z",
+  "lastTickAt": null,
+  "tickCount": 0,
+  "stage": "triage",
+  "completed": {},
+  "issuesTriaged": [],
+  "depsBumped": [],
+  "flakyFixed": false,
+  "sonar": {
+    "scans": 0,
+    "lastStatus": null,
+    "issuesFixed": []
+  },
+  "handoff": null,
+  "history": []
+}
