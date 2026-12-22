@@ -67,3 +67,14 @@
 2026-12-22T21:27:37.492Z  flaky       ran the suite 5 times: 5 passed, 0 failed {"flaky":[]}
 2026-12-22T21:27:37.493Z  flaky       no flaky test seen in this window {"ok":true,"model":false}
 2026-12-22T21:27:37.493Z  crew        handing off to audit {"from":"flaky"}
+2026-12-22T21:27:38.619Z  crew        committed 9342031
+2026-12-22T21:27:38.620Z  crew        sleeping 360s until the next tick
+2026-12-22T21:33:38.719Z  crew        tick 12 starting the audit stage {"startedAt":"2026-12-22T21:33:38.719Z"}
+2026-12-22T21:33:45.155Z  auditor     sonar analysis failed
+2026-12-22T21:33:45.155Z  audit       gine: Load active rules
+[INFO]  ScannerEngine: Load active rules (done) | time=427ms
+[ERROR] ScannerEngine: You are running CI analysis while Automatic Analysis is enabled. Please consider disabling one or the other.
+[ERROR] Bootstrapper: An error occurred: Error: Scanner engine failed with code 1
+
+ {"ok":false,"model":false}
+2026-12-22T21:33:45.155Z  crew        handing off to triage {"from":"audit"}
