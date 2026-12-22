@@ -1,0 +1,71 @@
+name: night shift
+
+# The crew runs here rather than on a laptop, so the six hours are really six
+# hours: the runner stays up, commits the log as it goes, and nothing depends on
+# a machine being awake.
+on:
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: How long the crew works
+        required: false
+        default: "6"
+  schedule:
+    - cron: "30 20 * * *"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: night-shift
+  cancel-in-progress: false
+
+jobs:
+  shift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18"
+
+      - name: install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          (cd apps/notes-api && npm install --no-audit --no-fund)
+
+      - name: install tirion
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh -o /tmp/tirion-install.sh
+          sh /tmp/tirion-install.sh --no-app
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: configure tirion
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          tirion config init --user || true
+          printf '%s' "$GEMINI_API_KEY" | tirion auth set google
+          printf '\nbuild_base_model_fallback = "gemini-3.1-flash-lite"\n\n[roles]\nbuild = "google/gemini-3.1-flash-lite"\nplan = "google/gemini-3.1-flash-lite"\nask = "google/gemini-3.1-flash-lite"\n' >> "$HOME/.tirion/config/user-settings.toml"
+          tirion --prompt "Reply with exactly: tirion-ready" --prompt-permission-mode fail-on-ask || true
+
+      - name: run the shift
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          OMEGA_MODEL: google:gemini-3.1-flash-lite
+          OMEGA_REPORT_MODEL: google:gemini-3.1-flash-lite
+          GITHUB_OWNER: Ankur2606
+          GITHUB_REPO: nightshift-crew
+          SONAR_ORG: ankur2606
+          SONAR_PROJECT_KEY: Ankur2606_nightshift-crew
+          SHIFT_HOURS: ${{ github.event.inputs.hours || '6' }}
+          SHIFT_TICK_SECONDS: "360"
+        run: node src/crew.mjs
