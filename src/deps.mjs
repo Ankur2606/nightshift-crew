@@ -51,6 +51,24 @@ export function bumpDependency(name, version) {
   return { section, installed: installed.ok, output: installed.output.slice(-600) };
 }
 
+/** Run the suite with the lcov reporter, so the analysis has real coverage to read. */
+export function runTestsWithCoverage() {
+  const result = run(
+    "node",
+    [
+      "--test",
+      "--experimental-test-coverage",
+      "--test-reporter=lcov",
+      "--test-reporter-destination=../../coverage/lcov.info",
+      "--test-reporter=spec",
+      "--test-reporter-destination=stdout",
+      "test/**/*.test.mjs"
+    ],
+    config.paths.app
+  );
+  return { ok: result.ok, output: result.output.slice(-600) };
+}
+
 export function runTests() {
   const result = run("npm", ["test"], config.paths.app);
   return { ok: result.ok, output: result.output };
