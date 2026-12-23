@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": "2026-12-23T12:40:50.050Z",
-  "tickCount": 35,
-  "stage": "audit",
+  "lastTickAt": "2026-12-23T12:49:08.378Z",
+  "tickCount": 36,
+  "stage": "triage",
   "completed": {
     "flaky:first": true
   },
@@ -14,15 +14,15 @@
   "depsBumped": [],
   "flakyFixed": true,
   "sonar": {
-    "scans": 8,
+    "scans": 9,
     "lastStatus": "ERROR",
     "issuesFixed": []
   },
   "handoff": {
-    "from": "flaky",
-    "to": "audit",
-    "note": "flaky test already fixed",
-    "at": "2026-12-23T12:40:50.050Z"
+    "from": "audit",
+    "to": "triage",
+    "note": "The project analysis currently shows 0% new coverage, causing the quality gate to fail. Attempts to address this via `tirion` encountered configuration errors, preventing automated generation of tests. Due to the inability to resolve the coverage gap within the current constraints, the quality gate remains in an ERROR state.",
+    "at": "2026-12-23T12:49:08.378Z"
   },
   "history": [
     {
