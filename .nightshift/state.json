@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T06:26:31.294Z",
-  "tickCount": 35,
-  "stage": "audit",
+  "lastTickAt": "2026-12-23T06:35:24.137Z",
+  "tickCount": 36,
+  "stage": "triage",
   "completed": {},
   "issuesTriaged": [
     34,
@@ -22,15 +22,15 @@
   "depsBumped": [],
   "flakyFixed": false,
   "sonar": {
-    "scans": 8,
+    "scans": 9,
     "lastStatus": "ERROR",
     "issuesFixed": []
   },
   "handoff": {
-    "from": "flaky",
-    "to": "audit",
-    "note": "no flaky test seen in this window",
-    "at": "2026-12-23T06:26:31.294Z"
+    "from": "audit",
+    "to": "triage",
+    "note": "The SonarQube quality gate remains in an `ERROR` state due to `new_coverage` being `0.0%`, falling short of the 80% threshold. I attempted to use Tirion to address this, but encountered a configuration error (`provider_profiles.google.authentication must name supported credential sources`). As I am unable to resolve the Tirion configuration issue within the budget, I cannot proceed with automated code changes to improve coverage. No commit was made as the gate did not improve.",
+    "at": "2026-12-23T06:35:24.137Z"
   },
   "history": []
 }
