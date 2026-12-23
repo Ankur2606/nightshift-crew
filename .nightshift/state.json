@@ -1,46 +1,18 @@
 {
   "version": 1,
-  "startedAt": "2026-12-22T20:26:47.055Z",
-  "lastTickAt": "2026-12-23T02:05:17.078Z",
-  "tickCount": 56,
+  "startedAt": null,
+  "lastTickAt": null,
+  "tickCount": 0,
   "stage": "triage",
-  "completed": {
-    "dep:zod": true
-  },
-  "issuesTriaged": [
-    6,
-    5,
-    22,
-    21,
-    20,
-    19,
-    18,
-    17,
-    16,
-    15,
-    14,
-    13
-  ],
-  "depsBumped": [
-    "zod"
-  ],
+  "completed": {},
+  "issuesTriaged": [],
+  "depsBumped": [],
   "flakyFixed": false,
   "sonar": {
-    "scans": 9,
-    "lastStatus": "OK",
+    "scans": 0,
+    "lastStatus": null,
     "issuesFixed": []
   },
-  "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "quality gate passing",
-    "at": "2026-12-23T02:05:17.078Z"
-  },
-  "history": [
-    {
-      "at": "2026-12-22T20:33:00.927Z",
-      "key": "dep:zod",
-      "note": "I updated the 'zod' dependency from 3.22.4 to 3.25.76, verified the tests passed, and committed the changes."
-    }
-  ]
+  "handoff": null,
+  "history": []
 }
