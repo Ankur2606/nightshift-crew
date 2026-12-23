@@ -1,36 +1,23 @@
 {
   "version": 1,
-  "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T08:31:26.006Z",
-  "tickCount": 54,
-  "stage": "flaky",
+  "startedAt": "2026-12-23T08:43:22.689Z",
+  "lastTickAt": "2026-12-23T08:43:24.897Z",
+  "tickCount": 1,
+  "stage": "maintain",
   "completed": {},
-  "issuesTriaged": [
-    34,
-    33,
-    32,
-    31,
-    30,
-    29,
-    28,
-    27,
-    26,
-    25,
-    24,
-    23
-  ],
+  "issuesTriaged": [],
   "depsBumped": [],
   "flakyFixed": false,
   "sonar": {
-    "scans": 13,
-    "lastStatus": "ERROR",
+    "scans": 0,
+    "lastStatus": null,
     "issuesFixed": []
   },
   "handoff": {
-    "from": "maintain",
-    "to": "flaky",
-    "note": "no safe dependency bumps left",
-    "at": "2026-12-23T08:31:26.006Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T08:43:24.897Z"
   },
   "history": []
 }

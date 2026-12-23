@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 2026-12-23T02:43:01.393Z  crew        shift started for 6 hours {"model":"google:gemini-3.1-flash-lite"}
 2026-12-23T02:43:01.394Z  crew        tick 1 starting the triage stage {"startedAt":"2026-12-23T02:43:01.394Z"}
 2026-12-23T02:43:03.369Z  triage      no untriaged issues left {"ok":true,"model":false}
@@ -334,3 +335,14 @@ An attempt to use `ask_tirion` to address this failed due to a local configurati
 2026-12-23T08:37:28.964Z  flaky       ran the suite 5 times: 5 passed, 0 failed {"flaky":[]}
 2026-12-23T08:37:28.964Z  flaky       no flaky test seen in this window {"ok":true,"model":false}
 2026-12-23T08:37:28.964Z  crew        handing off to audit {"from":"flaky"}
+=======
+2026-12-23T08:43:22.690Z  crew        shift started for 6 hours {"model":"google:gemini-3.1-flash-lite"}
+2026-12-23T08:43:22.691Z  crew        tick 1 starting the triage stage {"startedAt":"2026-12-23T08:43:22.691Z"}
+2026-12-23T08:43:24.897Z  triage      no untriaged issues left {"ok":true,"model":false}
+2026-12-23T08:43:24.898Z  crew        handing off to maintain {"from":"triage"}
+>>>>>>> 968a6a9 (nightshift: triage stage, tick 1)
+2026-12-23T08:43:25.438Z  crew        committed 968a6a9
+2026-12-23T08:43:25.438Z  crew        sleeping 360s until the next tick
+2026-12-23T08:49:25.523Z  crew        tick 2 starting the maintain stage {"startedAt":"2026-12-23T08:49:25.523Z"}
+2026-12-23T08:49:25.832Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
+2026-12-23T08:49:25.832Z  crew        handing off to flaky {"from":"maintain"}
