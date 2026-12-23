@@ -304,3 +304,9 @@ An attempt to use `ask_tirion` to address this failed due to a local configurati
 2026-12-23T08:05:27.939Z  crew        tick 50 starting the maintain stage {"startedAt":"2026-12-23T08:05:27.939Z"}
 2026-12-23T08:05:28.281Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
 2026-12-23T08:05:28.281Z  crew        handing off to flaky {"from":"maintain"}
+2026-12-23T08:05:29.837Z  crew        committed 88c5a20
+2026-12-23T08:05:29.838Z  crew        sleeping 360s until the next tick
+2026-12-23T08:11:29.849Z  crew        tick 51 starting the flaky stage {"startedAt":"2026-12-23T08:11:29.849Z"}
+2026-12-23T08:11:31.129Z  flaky       ran the suite 5 times: 5 passed, 0 failed {"flaky":[]}
+2026-12-23T08:11:31.129Z  flaky       no flaky test seen in this window {"ok":true,"model":false}
+2026-12-23T08:11:31.129Z  crew        handing off to audit {"from":"flaky"}
