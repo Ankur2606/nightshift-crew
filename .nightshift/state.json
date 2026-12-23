@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T06:08:22.973Z",
-  "tickCount": 32,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T06:14:26.674Z",
+  "tickCount": 33,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [
     34,
@@ -27,10 +27,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "The SonarQube quality gate continues to fail with `new_coverage` at 0.0%, falling below the 80% threshold.\n\nAlthough I attempted to address this by requesting Tirion to add unit tests, the agent encountered an authentication/configuration error (`provider_profiles.google.authentication must name supported credential sources`). Since there are no reported issues in SonarQube to address (likely due to the lack of code analysis coverage) and the automated test generation failed, I am unable to proceed with further remediation in this environment.\n\nThe current status remains:\n- **Quality Gate:** ERROR\n- **Metric:** `new_coverage` (0.0% / 80% threshold)\n- **Open Issues:** None (likely masking potential issues due to low coverage).",
-    "at": "2026-12-23T06:08:22.973Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T06:14:26.674Z"
   },
   "history": []
 }
