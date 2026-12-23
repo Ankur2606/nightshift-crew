@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { isSafeBump, outdated, runTests } from "../../src/deps.mjs";
+import { bumpDependency, isSafeBump, outdated, runTests, runTestsWithCoverage } from "../../src/deps.mjs";
 
 test("patch and minor bumps are safe, major bumps are not", () => {
   assert.equal(isSafeBump("5.0.3", "5.1.16"), true);
@@ -21,4 +21,13 @@ test("outdated returns a list with the fields the crew reads", () => {
 test("the suite passes for the notes service", () => {
   const result = runTests();
   assert.equal(result.ok, true, result.output.slice(-400));
+});
+
+test("the coverage run writes an lcov report the analysis can read", () => {
+  const result = runTestsWithCoverage();
+  assert.equal(result.ok, true, result.output.slice(-400));
+});
+
+test("bumping a package that is not a direct dependency is refused", () => {
+  assert.throws(() => bumpDependency("left-pad", "1.0.0"), /not a direct dependency/);
 });

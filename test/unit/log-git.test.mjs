@@ -12,3 +12,8 @@ test("a failed git call is swallowed only when the caller allows it", () => {
   assert.equal(git(["rev-parse", "--verify", "no-such-ref-here"], { allowFail: true }), "");
   assert.throws(() => git(["rev-parse", "--verify", "no-such-ref-here"]));
 });
+
+test("a git failure is reported unless the caller opts out", () => {
+  assert.throws(() => git(["rev-parse", "--verify", "no-such-ref"]));
+  assert.equal(git(["rev-parse", "--verify", "no-such-ref"], { allowFail: true }), "");
+});
