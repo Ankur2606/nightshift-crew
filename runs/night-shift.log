@@ -185,3 +185,7 @@ I attempted to engage `Tirion` to address the coverage issue, but the agent enco
 2026-12-23T12:07:09.692Z  crew        tick 30 starting the maintain stage {"startedAt":"2026-12-23T12:07:09.692Z"}
 2026-12-23T12:07:10.011Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
 2026-12-23T12:07:10.011Z  crew        handing off to flaky {"from":"maintain"}
+2026-12-23T12:07:11.365Z  crew        committed b2c5beb
+2026-12-23T12:07:11.365Z  crew        sleeping 360s until the next tick
+2026-12-23T12:13:11.452Z  crew        tick 31 starting the flaky stage {"startedAt":"2026-12-23T12:13:11.452Z"}
+2026-12-23T12:13:12.480Z  flaky       ran the suite 5 times: 4 passed, 1 failed {"flaky":[{"name":"the flush lands within the latency budget","failures":1}]}

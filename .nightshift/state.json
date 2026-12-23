@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": "2026-12-23T12:01:08.147Z",
-  "tickCount": 29,
-  "stage": "maintain",
+  "lastTickAt": "2026-12-23T12:07:10.011Z",
+  "tickCount": 30,
+  "stage": "flaky",
   "completed": {},
   "issuesTriaged": [],
   "depsBumped": [],
@@ -14,10 +14,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "triage",
-    "to": "maintain",
-    "note": "no untriaged issues left",
-    "at": "2026-12-23T12:01:08.147Z"
+    "from": "maintain",
+    "to": "flaky",
+    "note": "no safe dependency bumps left",
+    "at": "2026-12-23T12:07:10.011Z"
   },
   "history": []
 }
