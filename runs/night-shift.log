@@ -275,3 +275,8 @@ An attempt to use `ask_tirion` to address this failed due to a local configurati
 2026-12-23T07:33:29.586Z  crew        tick 45 starting the triage stage {"startedAt":"2026-12-23T07:33:29.586Z"}
 2026-12-23T07:33:31.731Z  triage      no untriaged issues left {"ok":true,"model":false}
 2026-12-23T07:33:31.731Z  crew        handing off to maintain {"from":"triage"}
+2026-12-23T07:33:33.310Z  crew        committed fb400f7
+2026-12-23T07:33:33.311Z  crew        sleeping 360s until the next tick
+2026-12-23T07:39:33.355Z  crew        tick 46 starting the maintain stage {"startedAt":"2026-12-23T07:39:33.354Z"}
+2026-12-23T07:39:33.722Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
+2026-12-23T07:39:33.722Z  crew        handing off to flaky {"from":"maintain"}
