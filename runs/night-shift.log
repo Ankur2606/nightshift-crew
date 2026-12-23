@@ -298,3 +298,8 @@
 2026-12-23T01:21:57.917Z  crew        tick 49 starting the triage stage {"startedAt":"2026-12-23T01:21:57.917Z"}
 2026-12-23T01:22:00.007Z  triage      no untriaged issues left {"ok":true,"model":false}
 2026-12-23T01:22:00.007Z  crew        handing off to maintain {"from":"triage"}
+2026-12-23T01:22:01.055Z  crew        committed 3eca762
+2026-12-23T01:22:01.055Z  crew        sleeping 360s until the next tick
+2026-12-23T01:28:01.156Z  crew        tick 50 starting the maintain stage {"startedAt":"2026-12-23T01:28:01.156Z"}
+2026-12-23T01:28:01.438Z  maintain    no safe dependency bumps left {"ok":true,"model":false}
+2026-12-23T01:28:01.439Z  crew        handing off to flaky {"from":"maintain"}
