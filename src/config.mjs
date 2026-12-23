@@ -50,7 +50,8 @@ export const config = {
     state: join(ROOT, ".nightshift", "state.json"),
     log: join(ROOT, "runs", "night-shift.log"),
     report: join(ROOT, "runs", "morning-report.md"),
-    app: join(ROOT, "apps", "notes-api")
+    app: join(ROOT, "apps", "notes-api"),
+    coverage: join(ROOT, "coverage")
   }
 };
 

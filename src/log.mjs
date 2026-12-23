@@ -7,12 +7,12 @@ import { config } from "./config.mjs";
  * The run log is the evidence of the shift: one line per thing that happened,
  * stamped with the moment it happened, in the order it happened.
  */
-export function writeLog(actor, message, extra = {}) {
+export function writeLog(actor, message, extra = {}, path = config.paths.log) {
   const at = new Date().toISOString();
   const tail = Object.keys(extra).length > 0 ? ` ${JSON.stringify(extra)}` : "";
   const line = `${at}  ${actor.padEnd(10)}  ${message}${tail}\n`;
-  mkdirSync(dirname(config.paths.log), { recursive: true });
-  appendFileSync(config.paths.log, line);
+  mkdirSync(dirname(path), { recursive: true });
+  appendFileSync(path, line);
   process.stdout.write(line);
   return line.trimEnd();
 }

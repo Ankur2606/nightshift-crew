@@ -17,21 +17,21 @@ const EMPTY = {
   history: []
 };
 
-export function loadState() {
-  if (!existsSync(config.paths.state)) return structuredClone(EMPTY);
+export function loadState(path = config.paths.state) {
+  if (!existsSync(path)) return structuredClone(EMPTY);
   try {
-    const parsed = JSON.parse(readFileSync(config.paths.state, "utf8"));
+    const parsed = JSON.parse(readFileSync(path, "utf8"));
     return { ...structuredClone(EMPTY), ...parsed };
   } catch {
     return structuredClone(EMPTY);
   }
 }
 
-export function saveState(state) {
-  mkdirSync(dirname(config.paths.state), { recursive: true });
-  const tmp = `${config.paths.state}.tmp`;
+export function saveState(state, path = config.paths.state) {
+  mkdirSync(dirname(path), { recursive: true });
+  const tmp = `${path}.tmp`;
   writeFileSync(tmp, `${JSON.stringify(state, null, 2)}\n`);
-  renameSync(tmp, config.paths.state);
+  renameSync(tmp, path);
 }
 
 export function hasDone(state, key) {

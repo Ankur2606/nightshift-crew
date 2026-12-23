@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { config } from "./config.mjs";
 
@@ -53,6 +53,7 @@ export function bumpDependency(name, version) {
 
 /** Run the suite with the lcov reporter, so the analysis has real coverage to read. */
 export function runTestsWithCoverage() {
+  mkdirSync(config.paths.coverage, { recursive: true });
   const result = run(
     "node",
     [
