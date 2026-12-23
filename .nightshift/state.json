@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": "2026-12-23T10:09:33.067Z",
-  "tickCount": 12,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T10:15:36.850Z",
+  "tickCount": 13,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [],
   "depsBumped": [],
@@ -14,10 +14,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "It appears I am unable to hand instructions to Tirion due to a configuration error (\"provider_profiles.google.authentication must name supported credential sources\").\n\nSince I cannot use Tirion, and there are no open issues reported by SonarQube (despite the coverage failure), I cannot proceed with the requested automated fix. The coverage failure indicates a lack of tests, which requires manual implementation.\n\nIf you would like me to manually inspect the codebase and attempt to add tests, please let me know.",
-    "at": "2026-12-23T10:09:33.067Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T10:15:36.850Z"
   },
   "history": []
 }
