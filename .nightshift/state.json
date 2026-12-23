@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T07:19:35.491Z",
-  "tickCount": 43,
-  "stage": "audit",
+  "lastTickAt": "2026-12-23T07:27:28.126Z",
+  "tickCount": 44,
+  "stage": "triage",
   "completed": {},
   "issuesTriaged": [
     34,
@@ -22,15 +22,15 @@
   "depsBumped": [],
   "flakyFixed": false,
   "sonar": {
-    "scans": 10,
+    "scans": 11,
     "lastStatus": "ERROR",
     "issuesFixed": []
   },
   "handoff": {
-    "from": "flaky",
-    "to": "audit",
-    "note": "no flaky test seen in this window",
-    "at": "2026-12-23T07:19:35.491Z"
+    "from": "audit",
+    "to": "triage",
+    "note": "The SonarQube quality gate continues to fail with a `new_coverage` of `0.0%` (threshold 80%). \n\nAn attempt to use `ask_tirion` to address this failed due to a local configuration issue (`user-settings.toml`). Consequently, no code changes could be applied, and subsequent scans confirm the status remains `ERROR`. Since no further progress can be made with the available tools, this task is concluded.",
+    "at": "2026-12-23T07:27:28.126Z"
   },
   "history": []
 }
