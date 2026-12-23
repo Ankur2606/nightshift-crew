@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-22T20:26:47.055Z",
-  "lastTickAt": "2026-12-23T00:44:43.322Z",
-  "tickCount": 43,
-  "stage": "audit",
+  "lastTickAt": "2026-12-23T00:51:16.400Z",
+  "tickCount": 44,
+  "stage": "triage",
   "completed": {
     "dep:zod": true
   },
@@ -26,15 +26,15 @@
   ],
   "flakyFixed": false,
   "sonar": {
-    "scans": 5,
+    "scans": 6,
     "lastStatus": "OK",
     "issuesFixed": []
   },
   "handoff": {
-    "from": "flaky",
-    "to": "audit",
-    "note": "no flaky test seen in this window",
-    "at": "2026-12-23T00:44:43.322Z"
+    "from": "audit",
+    "to": "triage",
+    "note": "quality gate passing",
+    "at": "2026-12-23T00:51:16.400Z"
   },
   "history": [
     {
