@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T04:22:18.847Z",
-  "tickCount": 16,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T04:28:25.864Z",
+  "tickCount": 17,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [
     34,
@@ -11,7 +11,9 @@
     32,
     31,
     30,
-    29
+    29,
+    28,
+    27
   ],
   "depsBumped": [],
   "flakyFixed": false,
@@ -21,10 +23,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "The SonarQube quality gate remains in an `ERROR` state due to insufficient test coverage (0% new coverage). While attempting to resolve this, the request to Tirion failed due to a local configuration issue (`provider_profiles.google.authentication`). As a result, no code changes could be made to address the coverage deficit, and the quality gate remains unchanged.",
-    "at": "2026-12-23T04:22:18.847Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "I have labeled and commented on issues 28 and 27.",
+    "at": "2026-12-23T04:28:25.864Z"
   },
   "history": []
 }
