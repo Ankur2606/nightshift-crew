@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T02:43:01.392Z",
-  "lastTickAt": "2026-12-23T04:49:20.246Z",
-  "tickCount": 20,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T04:55:30.251Z",
+  "tickCount": 21,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [
     34,
@@ -13,7 +13,9 @@
     30,
     29,
     28,
-    27
+    27,
+    26,
+    25
   ],
   "depsBumped": [],
   "flakyFixed": false,
@@ -23,10 +25,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "The SonarQube quality gate remains in an ERROR state due to insufficient new coverage (0.0%). Attempts to leverage Tirion to add tests failed due to a configuration issue with the agent (`user-settings.toml`). As I have exhausted my available tool calls and cannot resolve the agent's configuration, I am unable to automatically fix the coverage issue at this time.",
-    "at": "2026-12-23T04:49:20.246Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "I have labeled and commented on issues 26 and 25 to finalize their triage.",
+    "at": "2026-12-23T04:55:30.251Z"
   },
   "history": []
 }
