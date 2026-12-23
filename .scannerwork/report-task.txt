@@ -2,5 +2,5 @@ organization=ankur2606
 projectKey=Ankur2606_nightshift-crew
 serverUrl=https://sonarcloud.io
 dashboardUrl=https://sonarcloud.io/dashboard?id=Ankur2606_nightshift-crew
-ceTaskId=AaKjin6kKi0ao1WUWeS8
-ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKjin6kKi0ao1WUWeS8
+ceTaskId=AaKjjytUgyUDA18iVOm8
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKjjytUgyUDA18iVOm8
