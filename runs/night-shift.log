@@ -223,3 +223,11 @@ However, since the suite is now passing consistently across extended stress test
 2026-12-23T12:40:50.049Z  crew        tick 35 starting the flaky stage {"startedAt":"2026-12-23T12:40:50.049Z"}
 2026-12-23T12:40:50.050Z  flaky       flaky test already fixed {"ok":true,"model":false}
 2026-12-23T12:40:50.050Z  crew        handing off to audit {"from":"flaky"}
+2026-12-23T12:40:51.475Z  crew        committed 08a9cdc
+2026-12-23T12:40:51.475Z  crew        sleeping 360s until the next tick
+2026-12-23T12:46:51.557Z  crew        tick 36 starting the audit stage {"startedAt":"2026-12-23T12:46:51.557Z"}
+2026-12-23T12:46:51.602Z  auditor     tests with coverage failed
+2026-12-23T12:47:21.517Z  auditor     sonar analysis finished
+2026-12-23T12:47:21.918Z  auditor     quality gate: ERROR {"conditions":[{"metric":"new_reliability_rating","status":"OK","actual":"1","threshold":"1"},{"metric":"new_security_rating","status":"OK","actual":"1","threshold":"1"},{"metric":"new_maintainability_rating","status":"OK","actual":"1","threshold":"1"},{"metric":"new_coverage","status":"ERROR","actual":"0.0","threshold":"80"},{"metric":"new_duplicated_lines_density","status":"OK","actual":"0.0","threshold":"3"},{"metric":"new_security_hotspots_reviewed","status":"OK","actual":"100.0","threshold":"100"}]}
+2026-12-23T12:49:08.378Z  audit       The project analysis currently shows 0% new coverage, causing the quality gate to fail. Attempts to address this via `tirion` encountered configuration errors, preventing automated generation of tests. Due to the inability to resolve the coverage gap within the current constraints, the quality gate remains in an ERROR state. {"ok":true,"model":true}
+2026-12-23T12:49:08.378Z  crew        handing off to triage {"from":"audit"}
