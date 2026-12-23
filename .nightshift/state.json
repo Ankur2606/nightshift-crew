@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": null,
-  "tickCount": 0,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T08:58:45.632Z",
+  "tickCount": 1,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [],
   "depsBumped": [],
@@ -13,6 +13,11 @@
     "lastStatus": null,
     "issuesFixed": []
   },
-  "handoff": null,
+  "handoff": {
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T08:58:45.632Z"
+  },
   "history": []
 }
