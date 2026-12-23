@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": "2026-12-23T14:34:56.387Z",
-  "tickCount": 52,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T14:41:00.524Z",
+  "tickCount": 53,
+  "stage": "maintain",
   "completed": {
     "flaky:first": true
   },
@@ -25,10 +25,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "The SonarQube quality gate remains in an ERROR status because the test coverage is 0.0% (threshold 80%). \n\nI attempted to trigger an analysis and retrieve issues. No open issues were found. When I attempted to use Tirion to add unit tests, the agent returned a configuration error (`provider_profiles.google.authentication must name supported credential sources`).\n\nSince I cannot resolve the agent's internal configuration to generate the necessary test code, I am unable to improve the coverage and satisfy the quality gate at this time.",
-    "at": "2026-12-23T14:34:56.387Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T14:41:00.524Z"
   },
   "history": [
     {
