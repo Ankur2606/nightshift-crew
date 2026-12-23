@@ -1,9 +1,9 @@
 {
   "version": 1,
   "startedAt": "2026-12-23T08:58:43.224Z",
-  "lastTickAt": "2026-12-23T10:35:24.346Z",
-  "tickCount": 16,
-  "stage": "triage",
+  "lastTickAt": "2026-12-23T10:41:27.667Z",
+  "tickCount": 17,
+  "stage": "maintain",
   "completed": {},
   "issuesTriaged": [],
   "depsBumped": [],
@@ -14,10 +14,10 @@
     "issuesFixed": []
   },
   "handoff": {
-    "from": "audit",
-    "to": "triage",
-    "note": "The SonarQube quality gate continues to report an `ERROR` status due to a `new_coverage` of `0.0%` against a threshold of `80%`. Attempts to resolve this via automated tooling were hindered by local configuration issues preventing the addition of tests. Consequently, the quality gate remains unchanged.",
-    "at": "2026-12-23T10:35:24.346Z"
+    "from": "triage",
+    "to": "maintain",
+    "note": "no untriaged issues left",
+    "at": "2026-12-23T10:41:27.667Z"
   },
   "history": []
 }
