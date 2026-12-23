@@ -45,9 +45,8 @@ export function commitAndPush(message) {
   ]);
   const sha = git(["rev-parse", "--short", "HEAD"]);
   const remote = `https://x-access-token:${config.github.token}@github.com/${config.github.owner}/${config.github.repo}.git`;
-  // The runner and a restart can both push, so rebase before pushing rather than
-  // losing the commits when the branch has moved on.
-  git(["pull", "--rebase", "--autostash", remote, "main"], { allowFail: true });
+  // Push first. A rebase only happens after a rejected push, and a conflicted
+  // rebase is aborted so a half merged log never gets committed.
   git(["push", remote, "HEAD:main"], { allowFail: true });
   return { committed: true, sha };
 }
