@@ -1,0 +1,4 @@
+2026-12-23T02:43:01.393Z  crew        shift started for 6 hours {"model":"google:gemini-3.1-flash-lite"}
+2026-12-23T02:43:01.394Z  crew        tick 1 starting the triage stage {"startedAt":"2026-12-23T02:43:01.394Z"}
+2026-12-23T02:43:03.369Z  triage      no untriaged issues left {"ok":true,"model":false}
+2026-12-23T02:43:03.369Z  crew        handing off to maintain {"from":"triage"}
