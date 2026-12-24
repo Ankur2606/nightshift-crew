@@ -353,3 +353,6 @@
 2026-12-23T02:29:10.725Z  crew        shift finished, writing the morning report
 2026-12-23T02:29:12.254Z  crew        morning report written to /home/runner/work/nightshift-crew/nightshift-crew/runs/morning-report.md
 2026-12-23T02:29:12.838Z  crew        committed 7f051e6
+2026-12-24T00:37:55.946Z  crew        process restarted, resuming from the saved state {"stage":"audit"}
+2026-12-24T00:37:55.947Z  crew        shift finished, writing the morning report
+2026-12-24T00:38:00.194Z  crew        morning report written to /home/runner/work/nightshift-crew/nightshift-crew/runs/morning-report.md
