@@ -1,17 +1,13 @@
 # Morning report
 
-Written 2026-12-24T00:38:00.194Z after 59 ticks.
+Written 2026-12-25T00:31:51.462Z after 59 ticks.
 
 **Morning Maintenance Report**
 
-**Status**
-The scanner engine failed with code 1 due to a conflict between CI analysis and Automatic Analysis.
-
-**Action Required**
-Disable either the CI analysis or the Automatic Analysis configuration to resolve the recurring engine error.
-
-**Quality Gate**
-Quality gate status is failed (model: false).
+**Status:** The Scanner Engine failed repeatedly with code 1.
+**Root Cause:** CI analysis and Automatic Analysis are both enabled simultaneously.
+**Action Required:** Disable one of the two analysis methods to resolve the conflict.
+**Quality Gate:** Quality gate status could not be determined due to engine failure.
 
 ## Counts
 
