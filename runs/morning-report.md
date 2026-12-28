@@ -1,17 +1,17 @@
 # Morning report
 
-Written 2026-12-26T23:52:40.517Z after 59 ticks.
+Written 2026-12-28T00:07:25.367Z after 59 ticks.
 
-**Status Report**
+**Morning Maintenance Report**
 
-**What happened:**
-The scanner engine repeatedly failed with code 1.
+**Incident Summary**
+The scanner engine failed repeatedly with exit code 1.
 
-**What needs you:**
-Disable either CI analysis or Automatic Analysis, as both are currently enabled.
+**Required Action**
+Disable either the CI analysis or Automatic Analysis, as both are currently enabled.
 
-**Quality Gate:**
-Analysis failed; status is not model-ready.
+**Quality Gate**
+Quality gate status: Failed.
 
 ## Counts
 
