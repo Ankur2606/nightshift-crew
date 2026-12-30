@@ -1,17 +1,14 @@
 # Morning report
 
-Written 2026-12-29T03:07:46.232Z after 59 ticks.
+Written 2026-12-30T01:27:04.131Z after 59 ticks.
 
-**Maintenance Morning Report**
+**Status Report**
 
-**Incident Summary**
-The scanner engine failed repeatedly with code 1. The failure was caused by a configuration conflict between CI analysis and Automatic Analysis.
+**What happened:** The ScannerEngine failed with code 1. This error recurred across five separate attempts.
 
-**Required Action**
-Disable either the CI analysis or the Automatic Analysis setting to resolve the conflict.
+**What needs attention:** You are running CI analysis while Automatic Analysis is enabled. Disable one of these configurations to resolve the bootstrapper failure.
 
-**Quality Gate**
-The quality gate failed to evaluate due to the scanner engine error.
+**Quality Gate:** The analysis could not be completed; status is "model: false."
 
 ## Counts
 
