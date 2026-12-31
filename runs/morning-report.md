@@ -1,14 +1,13 @@
 # Morning report
 
-Written 2026-12-30T01:27:04.131Z after 59 ticks.
+Written 2026-12-31T01:12:57.185Z after 59 ticks.
 
 **Status Report**
 
-**What happened:** The ScannerEngine failed with code 1. This error recurred across five separate attempts.
-
-**What needs attention:** You are running CI analysis while Automatic Analysis is enabled. Disable one of these configurations to resolve the bootstrapper failure.
-
-**Quality Gate:** The analysis could not be completed; status is "model: false."
+**Incident:** The Scanner Engine failed repeatedly with exit code 1.
+**Root Cause:** CI analysis and Automatic Analysis are enabled simultaneously.
+**Action Required:** Disable either CI analysis or Automatic Analysis to resolve the conflict.
+**Quality Gate:** Failed due to engine termination.
 
 ## Counts
 
