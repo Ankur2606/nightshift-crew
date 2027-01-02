@@ -1,13 +1,13 @@
 # Morning report
 
-Written 2027-01-01T01:30:24.611Z after 59 ticks.
+Written 2027-01-02T01:26:07.351Z after 59 ticks.
 
 **Morning Report**
 
-**Status:** The scanner engine failed repeatedly with code 1. 
-**Root Cause:** CI analysis and Automatic Analysis are both enabled simultaneously. 
-**Action Required:** Disable either CI analysis or Automatic Analysis.
-**Quality Gate:** Failed due to engine errors.
+**Status:** The Scanner engine failed repeatedly with exit code 1.
+**Cause:** CI analysis and Automatic Analysis are both currently enabled.
+**Action Required:** Disable either CI analysis or Automatic Analysis to resolve the conflict.
+**Quality Gate:** Failed.
 
 ## Counts
 
